@@ -2,7 +2,7 @@
 
 ## Hi, I'm Shane Pingleton
 
-**Owner / Super Admin and Head of Operations, X Development MAGIC✨️LAB**
+**Owner / Super Admin, and Project Manager, for X Development MAGIC✨️LAB**
 
 Welcome! All are welcome here — everyone is welcome to explore, learn, and participate.
 

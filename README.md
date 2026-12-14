@@ -1,4 +1,4 @@
-![X Development MAGIC LAB logo](logo.png)
+![X Development MAGIC LAB logo](logo-wide.png)
 
 ## Hi, I'm Shane Pingleton
 
